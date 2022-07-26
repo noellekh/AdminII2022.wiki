@@ -22,5 +22,5 @@
 
 # Prototype
 
-* [Configuration]()
+* [Configuration](https://github.com/noellekh/AdminII2022/wiki/Configuration)
 
