@@ -16,6 +16,6 @@ Traduction CdC
 
 ## Elément de configuration
 
--[] Installation
--[X] Configuration
+- [ ] Installation
+- [X] Configuration
 
