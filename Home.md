@@ -7,5 +7,6 @@
 
 ## Tâches 
 
- | MAIL| VOIP | WEB | DNS
- | ----| -----|-----|----- |
+       | MAIL| VOIP | WEB | DNS
+       | ----| -----|-----|----- |
+Analyse| X   | X    | /   | /    |
