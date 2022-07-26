@@ -15,35 +15,38 @@
         <th>VoIP</th>
         <th>DNS</th>
     </tr>
+
     <tr>
         
         <th>Analyse</th>
-        <th>X</th>
-        <th></th>
-        <th>X</th>
-        <th></th>
+        <td>X</td>
+        <td></td>
+        <td>X</td>
+        <td></td>
     </tr>
+
     <tr>
-        
-        <th>Documentation</th>
-        <th>X</th>
-        <th></th>
-        <th>X</th>
-        <th></th>
+        <td>Documentation</td>
+        <td>X</td>
+        <td></td>
+        <td>X</td>
+        <td></td>
     </tr>
+
     <tr>
         <th>Configuration</th>
-        <th></th>
-        <th>X</th>
-        <th></th>
-        <th>X</th>
+        <td></td>
+        <td>X</td>
+        <td></td>
+        <td>X</td>
     </tr>
-       <tr>
+
+    <tr>
         <th>Sécurité</th>
-        <th></th>
-        <th>X</th>
-        <th></th>
-        <th>X</th>
+        <td></td>
+        <td>X</td>
+        <td></td>
+        <td>X</td>
     </tr>
 
 </table>
