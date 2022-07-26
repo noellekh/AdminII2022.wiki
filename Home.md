@@ -9,10 +9,41 @@
 
 <table>
     <tr>
-        <th>VERB</th>
-        <th>URL</th>
-        <th>Description</th>
-        <th>PRE</th>
-        <th>POST</th>
+        <th></th>
+        <th>Mail</th>
+        <th>Web</th>
+        <th>VoIP</th>
+        <th>DNS</th>
     </tr>
+    <tr>
+        
+        <th>Analyse</th>
+        <th>X</th>
+        <th></th>
+        <th>X</th>
+        <th></th>
+    </tr>
+    <tr>
+        
+        <th>Documentation</th>
+        <th>X</th>
+        <th></th>
+        <th>X</th>
+        <th></th>
+    </tr>
+    <tr>
+        <th>Configuration</th>
+        <th></th>
+        <th>X</th>
+        <th></th>
+        <th>X</th>
+    </tr>
+       <tr>
+        <th>Sécurité</th>
+        <th></th>
+        <th>X</th>
+        <th></th>
+        <th>X</th>
+    </tr>
+
 </table>
