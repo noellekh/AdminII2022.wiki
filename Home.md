@@ -7,11 +7,11 @@
 
 ## Tâches 
 
-|              | MAIL| VOIP | WEB | DNS
-|-----         | ----| -----|-----|----- |
+|              | MAIL| VOIP | WEB | DNS  |Prototype|
+|-----         | ----| -----|-----|----- |---------|
 |Analyse       | X   | X    | /   | /    |
 |Documentation | X   | X    | /   | /    |
-|Configuration | /   | /    | X   | X    |
+|Configuration | /   | /    | X   | X    |X        |
 |Sécurité      | /   | /    | X   | X    |
 
 
