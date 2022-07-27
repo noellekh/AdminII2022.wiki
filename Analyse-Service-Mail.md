@@ -23,7 +23,7 @@ Il faudra donc;
 
 <details>
 <summary>
-# SMTP
+SMTP
 </summary>
 
 
@@ -39,7 +39,7 @@ Il faudra donc;
 
 <details>
 <summary>
-# POP/IAMP
+POP/IAMP
 </summary>
 
 ### Courier Mail Server
@@ -52,7 +52,7 @@ Il faudra donc;
 
 <details>
 <summary>
-# SMTP + POP/IAMP
+SMTP + POP/IAMP
 </summary>
 
 ### AlternC
