@@ -20,6 +20,13 @@ Il faudra donc;
 # Indentification et comparaison des solutions
 
 ## Descriptif des solutions possibles
+<details>
+<summary>
+SMTP
+</summary>
+</details>
+
+
 ## Comparatif
 
 |Solutions|Prix par an| Taille | Backup | Autre|
