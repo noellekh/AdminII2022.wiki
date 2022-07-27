@@ -9,10 +9,10 @@
 
 |              | MAIL| VOIP | WEB | DNS  |Prototype|
 |-----         | ----| -----|-----|----- |---------|
-|Analyse       | X   | X    | /   | /    |
-|Documentation | X   | X    | /   | /    |
+|Analyse       | X   | X    | /   | /    | /       |
+|Documentation | X   | X    | /   | /    | /       |
 |Configuration | /   | /    | X   | X    |X        |
-|Sécurité      | /   | /    | X   | X    |
+|Sécurité      | /   | /    | X   | X    |/        |
 
 
 # Plan de travail
