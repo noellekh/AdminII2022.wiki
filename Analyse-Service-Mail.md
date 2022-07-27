@@ -22,8 +22,11 @@ Il faudra donc;
 ## Descriptif des solutions possibles
 
 <details>
- SMTP
 <summary>
+
+ SMTP
+</summary>
+
 
 ### Exim
 
@@ -33,7 +36,6 @@ Il faudra donc;
 
 ### qmail
 
-</summary>
 </details>
 
 <details>
