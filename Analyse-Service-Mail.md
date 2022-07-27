@@ -33,7 +33,8 @@ SMTP
 
 ### Sendmail
 
-### qmail
+### SendGrid
+[source](https://www.emailvendorselection.com/free-smtp-servers/)
 
 </details>
 
