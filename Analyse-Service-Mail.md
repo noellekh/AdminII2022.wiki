@@ -23,8 +23,7 @@ Il faudra donc;
 
 <details>
 <summary>
-
- SMTP
+# SMTP
 </summary>
 
 
@@ -39,11 +38,9 @@ Il faudra donc;
 </details>
 
 <details>
-
-
-POP/IAMP
-
 <summary>
+# POP/IAMP
+</summary>
 
 ### Courier Mail Server
 
@@ -51,14 +48,12 @@ POP/IAMP
 
 ### Dovecot
 
-</summary>
 </details>
 
 <details>
-
-SMTP + POP/IAMP
-
 <summary>
+# SMTP + POP/IAMP
+</summary>
 
 ### AlternC
 
@@ -68,7 +63,6 @@ SMTP + POP/IAMP
 
 ### Poste
 
-</summary>
 </details>
 
 
