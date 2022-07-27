@@ -20,9 +20,10 @@ Il faudra donc;
 # Indentification et comparaison des solutions
 
 ## Descriptif des solutions possibles
+
 <details>
+ SMTP
 <summary>
-## SMTP
 
 ### Exim
 
@@ -36,9 +37,11 @@ Il faudra donc;
 </details>
 
 <details>
-<summary>
 
-## POP/IAMP
+
+POP/IAMP
+
+<summary>
 
 ### Courier Mail Server
 
@@ -50,8 +53,10 @@ Il faudra donc;
 </details>
 
 <details>
+
+SMTP + POP/IAMP
+
 <summary>
-## SMTP + POP/IAMP
 
 ### AlternC
 
