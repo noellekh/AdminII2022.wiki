@@ -60,7 +60,7 @@ POP/IAMP
 
 ### Cyrus
 
-C'est un serveur de messagerie IMAP. Il a la caractéristique d'être à la fois un serveur mail, serveur de contacts et de calendrier. Il sait gérer un nombre important de courriers à la fois. Il est assez robuste, rapide et sécurisé. 
+C'est un serveur de messagerie IMAP. Il a la caractéristique d'être à la fois un serveur mail, serveur de contacts et de calendrier. Il sait gérer un nombre important de courriers à la fois. Il est assez robuste, rapide et sécurisé. Son désavantage est l'exécution de code arbitraire dont peuvent en profiter des utilisateurs malveillants. 
 
 [source](https://www.cyrusimap.org)
 
@@ -89,19 +89,29 @@ C'est un agent de transfère de mail (MTA). Il utilise les protocoles SMTP, POP 
 
 ## Comparatif
 
-|Solutions          |SMTP       | POP    | IAMP   | +                | - | OS|
-|-------------------|-----------|--------|--------|------            |---|---|
-|Postfix            | oui       | non    | non    |simple, 
-                                                  | complet, sécurisé|
-|SendMail           |
-|SendGrid           |
-|Cyrus              |
-|Dovecot            |
-|Courier Mail Server|
+|Solutions          |SMTP       | POP    | IAMP   | +                  | -             | OS   |
+|-------------------|-----------|--------|--------|--------------------|---------------|------|
+|Postfix            | oui       | non    | non    |simple, sécurisé    |mémoire        | cross|
+|Exim               | oui       | non    | non    |ticketing, ip       |complexe       | UNIX |
+|SendMail           | oui       | non    | non    |complet             |complexe       | cross|
+|SendGrid           | oui       | non    | non    |validation adresse  | payant        | cross|
+|Cyrus              | non       | oui    | oui    |nombre de courrier. |code arbitraire| cross|
+|Dovecot            | non       | oui    | oui    | sécurité           |               | UNIX |
+|Courier Mail Server| oui       | oui    | oui    |sécurité, sauvegarde| payant        |cross |
 ## Choix, descriptif précis et justification de la solution
+
+Comme choix nous allons choisir **Postfix** pour le SMTP et **Dovecot** pour POP3/IAMP. Postfix car il est assez complet et simple d'utilisation et la sécurité reste la majeure préoccupation des échanges de mails. De plus il possède une bonne documentation ce qui permet de facilement trouver des solutions en cas d'erreurs ou de bugs. Dovecot pour le protocole POP3 et IAMP car il a également l'aspect sécurité et une bonne documentation. 
 
 ## Elément de configuration
 
-- [ ] Installation
-- [X] Configuration
+- [ ] Installer Postfix
+- [ ] Installer Dovecot
+- [ ] Configurer Postfix avec la fonctionnalité SMTP
+- [ ] Configurer Dovecot avec la fonctionnalité POP/IAMP
+- [ ] Définir le nom de domaine
+- [ ] Créer les adresses mails pour les employés, la secrétaire et les commerciaux.
+- [ ] Configurer le DNS avec le SOA externe
+- [ ] Permettre l'envoie de courrier
+- [ ] Permettre la réception de courrier
+
 
