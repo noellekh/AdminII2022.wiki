@@ -22,7 +22,45 @@ Il faudra donc;
 ## Descriptif des solutions possibles
 <details>
 <summary>
-SMTP
+## SMTP
+
+### Exim
+
+### Postfix
+
+### Sendmail
+
+### qmail
+
+</summary>
+</details>
+
+<details>
+<summary>
+
+## POP/IAMP
+
+### Courier Mail Server
+
+### Cyrus
+
+### Dovecot
+
+</summary>
+</details>
+
+<details>
+<summary>
+## SMTP + POP/IAMP
+
+### AlternC
+
+### BlueMind
+
+### OBM
+
+### Poste
+
 </summary>
 </details>
 
