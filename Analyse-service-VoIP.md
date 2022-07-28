@@ -46,6 +46,8 @@ Pour finir il faut:
 
 * Configurer le SOA interne pour les appels extérieurs 
 
+* Configurer les différents connexions des compartiments 
+
 * Sécurisé avec un firewall
 
 # Indentification et comparaison des solutions
