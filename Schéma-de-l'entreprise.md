@@ -4,7 +4,7 @@
 
 # Description du schéma
 <details>
-<summary> ## DMZ </summary>
+<summary> DMZ </summary>
 
 ### SOA externe
 
@@ -16,7 +16,9 @@
 
 </details>
 
-## Intranet
+<details>
+
+<summary> Intranet</summary>
 
 ### Resolveur
 
@@ -28,7 +30,11 @@
 
 ### Serveur Web
 
-## LAN interne
+</details>
+
+<details>
+
+<summary> LAN interne </summary>
 
 ### Direction
 
@@ -42,4 +48,8 @@
 
 ### Commerciaux
 
-## Clients
+</details>
+
+<details>
+
+<summary> Clients</summary>
