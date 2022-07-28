@@ -1,6 +1,52 @@
 # Besoins techniques
 
-Traduction CdC
+## Cahier des charges
+
+L'entreprise WoodyToys souhaite avoir un service de téléphonie IP avec un plan de numérotation pour chaque poste. De plus il faudra;
+
+* Un service VoIP accessible depuis Internet avec une adresse de contact contact@woodytoys.be. 
+
+* Les appels doivent arriver sur le poste de la secrétaire.
+
+* Il faut garantir une communication entre les employés à l'intérieur comme à l'extérieur de l'entreprise.
+
+* Les communications doivent être identifiées avec:
+
+- les ouvrier qui ont un poste de telephone IP dans l'atelier et le hangar pour communiquer avec les autres départements internes,
+
+- la secrétaire qui a un PC avec un softphone pour contacter tout le monde n'importe où,
+
+- le service comptable composé de 2 bureaux avec un numéro commun pour joindre le comptable disponible, et un numéro spécifique par bureau. Ils peuvent communiquer avec l'extérieur et tout le monde à l'intérieur sauf le directeur,
+
+- les commerciaux qui sont dans un même bureau ils peuvent joindre l'extérieur et tout le monde en interne sauf le directeur. Ils ont en plus un smartphone pour les déplacements,
+
+- la direction avec un numéro qui peut joindre tout le monde en interne et en externe. On ne peut joindre directement ce numéro, il faut passer par la secrétaire.
+
+Il faut de plus une boite vocale pour les employés. 
+
+Pour la fusion des deux entreprise il faut:
+
+* fusionner les deux plans d'adressage sans trop de changement
+
+* configurer les serveurs pour que les deux sites puissent communiquer entre eux avec le nouveau plan d'adressage.
+
+Pour finir il faut: 
+
+* configurer la videoconference
+
+* utiliser les téléphone ou passerelle SIP vers la téléphonie classique.
+
+## Besoins Techniques
+
+* Configurer un serveur VoIP 
+
+* Etablir un plan d'adressage
+
+* configurer les voicemails
+
+* Configurer le SOA interne pour les appels extérieurs 
+
+* Sécurisé avec un firewall
 
 # Indentification et comparaison des solutions
 
@@ -51,5 +97,12 @@ Le choix pour le service VoIP est **Asteriks** car c'est un logiciel assez compl
 
 ## Elément de configuration
 
-- [ ] Installation
-- [X] Configuration
+- [ ] Installation d'Astériks
+- [ ] Configuration de base dans le fichier sip.conf
+- [ ] Configuration des utilisateurs dans le fichier users.conf
+- [ ] Configuration du Dialplan dans extensions.conf
+- [ ] Configuration des messageries dans voicemail.conf
+- [ ] Configurer le DNS (SOA externe)
+- [ ] Gestion des communications entre les différents postes avec l'IP
+
+
