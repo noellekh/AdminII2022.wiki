@@ -1,6 +1,7 @@
 # Home
 
-# [Schéma de l'entreprise](https://github.com/noellekh/AdminII2022/wiki/Schéma-de-l'entreprise)
+* [Accueil](https://github.com/noellekh/AdminII2022/wiki)
+* [Schéma de l'entreprise](https://github.com/noellekh/AdminII2022/wiki/Schéma-de-l'entreprise)
 
 # Service Mail
 
