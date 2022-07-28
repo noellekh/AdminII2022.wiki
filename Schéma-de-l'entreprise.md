@@ -3,8 +3,8 @@
 ![](https://github.com/noellekh/AdminII2022/blob/main/admin%20II2.jpg)
 
 # Description du schéma
-
-## DMZ
+<details>
+<summary> ## DMZ </summary>
 
 ### SOA externe
 
@@ -13,6 +13,8 @@
 ### Serveur Mail
 
 ### Reverse Proxy
+
+</details>
 
 ## Intranet
 
