@@ -1,5 +1,7 @@
 # Besoins techniques
 
+## Cahier des charges
+
 Chaque employé de l'entreprise dispose d'une adresse électronique de la forme nom.prenom@woodytoys.be.
 Il existe également des adresses génériques pour la secrétaire; contact@woodytoys.be et pour les commerciaux; b2b@woodytoys.be.
 
@@ -16,6 +18,21 @@ Il faudra donc;
 * attribuer les adresses électroniques aux employés,
 
 * Configurer les adresses génériques.
+
+## Besoins techniques
+
+Il faut:
+
+* un serveur POP sur le port 110 pour réceptionner le courrier et le stocker en local.
+
+* un serveur IMAP sur le port 143 pour accéder directement aux courriers depuis le serveur
+
+* Configurer le DNS (SOA externe) pour les envois et réception 
+
+* Attribuer les adresses mails aux employés
+
+* Configurer les adresses génériques.
+ 
 
 # Indentification et comparaison des solutions
 
