@@ -1,10 +1,21 @@
 # Organisation des configurations
 
-Les fichiers de configuration du service Mail se trouve ici.
+Les fichiers de configuration du service Mail se trouve [ici](https://github.com/noellekh/AdminII2022/tree/main/VoIP).
 
 Ils sont organisés de la manière suivante;
 
-* ...
+* le [Dockerfile] reprend les commande pour la création de l'image docker d'Astéries ainsi que les volumes et désigne les fichiers dans les quels se trouvent les configurations.
+
+* dans le dossier [conf](https://github.com/noellekh/AdminII2022/tree/main/VoIP/conf) se trouvent les fichiers de configuration d'Astéries qui sont;
+
+- [sip.conf](https://github.com/noellekh/AdminII2022/blob/main/VoIP/conf/sip.conf): configuration globale d'Astéries
+
+- [users.conf](https://github.com/noellekh/AdminII2022/blob/main/VoIP/conf/users.conf): configuration des utilisateurs
+
+- [extensions.conf](https://github.com/noellekh/AdminII2022/blob/main/VoIP/conf/extensions.conf): configuration du Dialplan
+
+- [voicemail.conf](https://github.com/noellekh/AdminII2022/blob/main/VoIP/conf/voicemail.conf): configuration des messagerie vocales.
+
 
 # Maintenance
 
