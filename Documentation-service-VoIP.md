@@ -20,7 +20,7 @@ Ils sont organisés de la manière suivante;
 
 ## sip.conf
 
-> Dans ce fichier on retrouve les configurations de base d'Asteriks. C'est ici qu'on peut définir le > > domaine, configurer le réseau, configurer la nat, définir le type d'appels, choisir les protocoles, > > choisir le port et choisir la langue. 
+> Dans ce fichier on retrouve les configurations de base d'Asteriks. C'est ici qu'on peut définir le domaine, configurer le réseau, configurer la nat, définir le type d'appels, choisir les protocoles, choisir le port et choisir la langue. 
 
 Dans ce fichier on peut:
 
