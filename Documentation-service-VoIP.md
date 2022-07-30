@@ -20,9 +20,9 @@ Ils sont organisés de la manière suivante;
 
 ## sip.conf
 
-> Dans ce fichier on retrouve les configurations de base d'Asteriks. C'est ici qu'on peut définir le domaine, configurer le réseau, configurer la nat, définir le type d'appels, choisir les protocoles, choisir le port et choisir la langue. 
+>_Pour le technicien_ Dans ce fichier on retrouve les configurations de base d'Asteriks. C'est ici qu'on peut définir le domaine, configurer le réseau, configurer la nat, définir le type d'appels, choisir les protocoles, choisir le port et choisir la langue. 
 
-Dans ce fichier on peut:
+Les élément déjà configurés:
 
 * choisir la langue `language=fr`
 
@@ -35,8 +35,9 @@ Dans ce fichier on peut:
 
 
 ## users.conf
+> _Pour le technicien_ Dans ce fichier se trouvent les différents type d'utilisateurs de l'entreprise avec leur pseudo `username`, leur mot de passe `secret`, leur ID `Callerid`, le numéro de leur mailbox `mailbox` ainsi que leur contexte dans l'entreprise `context`. C'est ici qu'on peut **ajouter, supprimer et modifier** un utilisateur.
 
-Ici se trouvent les différents utilisateurs ainsi que leurs configurations. 
+Element déjà configurés:
 
 * Tous les utilisateurs peuvent passer et recevoir des appels `type=friend ` et possèdent un compte SIP `hassip=yes `
 
