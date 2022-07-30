@@ -31,7 +31,21 @@ Dans ce fichier on peut:
 * Définir les types d'appels, ici entrant et sortant `type = friend `
 
 ## users.conf
-# Maintenance
+
+Ici se trouvent les différents utilisateurs ainsi que leurs configurations. 
+
+* Tous les utilisateurs peuvent passer et recevoir des appels `type=friend ` et possèdent un compte SIP `hassip=yes `
+
+C'est dans ce fichier que les dialplan sont définis pour chaque utilisateur à savoir; 
+   * le directeur
+   * la secrétaire
+   * le bureau des comptables et comptable 1 et 2
+   * les commerciaux
+   * l'atelier
+   * le hangar
+   * le voicemail
+
+ # Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
