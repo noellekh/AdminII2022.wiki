@@ -16,7 +16,21 @@ Ils sont organisés de la manière suivante;
 
    - [voicemail.conf](https://github.com/noellekh/AdminII2022/blob/main/VoIP/conf/voicemail.conf): configuration des messagerie vocales.
 
+[source](https://hotkey404.com/asterisk-tutorial-minimal-sip-users-peers-configuration/)
 
+## sip.conf
+
+Dans ce fichier on peut:
+
+* choisir la langue `language=fr`
+
+* Désigner le port (ici le port standard 5060) `bindport=5060`
+
+* Configurer le réseau avec écoute des requêtes UDP pour toutes les interface en IPv4 `udpbindaddr=0.0.0.0`
+
+* Définir les types d'appels, ici entrant et sortant `type = friend `
+
+## users.conf
 # Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
