@@ -20,7 +20,7 @@ Ils sont organisés de la manière suivante;
 
 ## sip.conf
 
->_Pour le technicien_ Dans ce fichier on retrouve les configurations de base d'Asteriks. C'est ici qu'on peut définir le domaine, configurer le réseau, configurer la nat, définir le type d'appels, choisir les protocoles, choisir le port et choisir la langue. 
+>_Pour le technicien_ - Dans ce fichier on retrouve les configurations de base d'Asteriks. C'est ici qu'on peut définir le domaine, configurer le réseau, configurer la nat, définir le type d'appels, choisir les protocoles, choisir le port et choisir la langue. 
 
 Les élément déjà configurés:
 
@@ -35,7 +35,7 @@ Les élément déjà configurés:
 
 
 ## users.conf
-> _Pour le technicien_ Dans ce fichier se trouvent les différents type d'utilisateurs de l'entreprise avec leur pseudo `username`, leur mot de passe `secret`, leur ID `Callerid`, le numéro de leur mailbox `mailbox` ainsi que leur contexte dans l'entreprise `context`. C'est ici qu'on peut **ajouter, supprimer et modifier** un utilisateur.
+> _Pour le technicien_  - Dans ce fichier se trouvent les différents type d'utilisateurs de l'entreprise avec leur pseudo `username`, leur mot de passe `secret`, leur ID `Callerid`, le numéro de leur mailbox `mailbox` ainsi que leur contexte dans l'entreprise `context`. C'est ici qu'on peut **ajouter, supprimer et modifier** un utilisateur.
 
 Element déjà configurés:
 
@@ -50,7 +50,29 @@ C'est dans ce fichier que les dialplan sont définis pour chaque utilisateur à 
    * le hangar
    * le voicemail
 
- # Maintenance
+## extensions.conf
+> _Pour le technicien_ - Dans ce fichier se trouvent les extensions des différents départements. C'est dans ce fichier qu'on gère les connexions des appels. On peut configurer les options suivantes; décrocher `extensions => xxx,1, Answer`, le dial vers le département `extensions => xxx,2, Dial(SIP/${context}, 30)`, la messagerie vocale `extensions => xxx,2, VOICEMAIL(xxx)`, et décrocher `extensions => xxx,4, Hangup`. 
+
+Exemple d'éléments configuré:
+
+pour le directeur qui peut joindre la secrétaire: 
+
+```shell
+[100]
+
+exten => 101, 1, Answer
+exten => 101, 2, Dial(SIP/secretariat,30)
+exten => 101, 3, Voicemail(500)
+exten => 101, 4, Hangup
+
+```
+
+La première ligne indique une réponse à l'appel. La deuxième: lorsqu'on compose le 101 et qu'il n'y a pas de réponse au bout de 20 on passe à l'étape d'après qui est la boite vocale (troisième ligne). Sinon on raccroche. 
+
+## voicemail.conf
+
+
+# Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
