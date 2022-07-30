@@ -143,3 +143,19 @@ Unable to connect to remote asterisk (does /var/run/asterisk/asterisk.ctl exist?
 ```shell
 # asterisk -vvvc
 ```
+
+[source](https://wiki.asterisk.org/wiki/display/AST/Troubleshooting)
+
+* Ne pas pouvoir se connecter à distance. On verra comme message d'erreur;
+
+```shell
+Unable to connect to remote asterisk (does /var/run/asterisk/asterisk.ctl exist?)
+```
+
+Les causes de ce problème sont soit
+
+- L'utilisateur ne possède pas les permission, pour cela il faut vérifier les permission pour le fichier _asteriks.ctl_ qui est le fichier de de configuration de communication de deux réseaux distants ou locaux.
+
+- L'utilisateur n'a pas les permissions d'écriture pour le répertoire _/var/run/astriks/_ qui est le répertoire de lancement d'Astéries par défaut. (Il est crée la première fois qu'Asteriks est lancé).
+
+- asteriks.ctl n'existe pas car Asteriks n'est pas lancé ou bien il a été lancé et s'est arrêté brusquement. 
