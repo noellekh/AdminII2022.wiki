@@ -120,8 +120,26 @@ En cas de départ d'un employé (commercial, comptable) il suffit de supprimer l
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
 
-* Logs : Fichiers /X/Y/logs.log
+* Logs : Fichiers /etc/asterisk/logger.conf
 * Procédure de test 1 : Taper la commande "...." pour tester la joignabilité du service. Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.
 * Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY. Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.
 
 ## Erreurs fréquentes
+
+* Ne pas réussir à faire tourner Asteriks en background. Par exemple en démarrant Asteriks on obtient 
+```shell
+[root@server ~]# service asterisk start
+Starting asterisk:                                         [  OK  ]
+[root@server ~]# asterisk -r
+Asterisk version, Copyright (C) 1999 - 2010 Digium, Inc. and others.
+Created by Mark Spencer <markster@digium.com>
+=========================================================================
+Unable to connect to remote asterisk (does /var/run/asterisk/asterisk.ctl exist?)
+```
+
+
+-> **Solution** : on va passer en mode console en passant le paramètre **-c**
+
+```shell
+# asterisk -vvvc
+```
