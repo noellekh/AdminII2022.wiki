@@ -71,16 +71,48 @@ La première ligne indique une réponse à l'appel. La deuxième: lorsqu'on comp
 
 ## voicemail.conf
 
+> _Pour le technicien_ - Dans ce fichier se trouve la configuration de la boite vocale pour chaque département. On peut configurer des réglages comme le format `format=wav`, la longueur du message `maxmsg=100`, etc. Pour chaque département il y a le mot de passe de la boite vocale.
+
+Elements déjà configuré:
+
+```shell
+[bureau_compta]
+200 => 1200, Bureau Comptables
+201 => 1201, Comptable 1
+202 => 1202, Comptable 2
+```
 
 # Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
+Afin de mettre à jour les logiciel il faut aller dans le dossier VoIP et taper:
+```sell
+sudo apt update
+sudo apt upgrade
+```
+
 ## Procédure en cas d'ajout d'un nouvel utilisateur
+
+> Les nouveaux utilisateurs n'ont pas de configuration VoIP propre. Ils font partie d'un département et c'est à ce département que s'appliquent les configurations du VoIP. On peur cependant ajouter un employé dans le commercial.
+
+Pour ajouter un nouvel employé au département "Commerciaux" il faut aller dans tout d'abord lui définir un numéro dans le plan de numérotation, ensuite dans le fichier [users.conf](https://github.com/noellekh/AdminII2022/blob/main/VoIP/conf/users.conf) ajouter son numéro SIP ainsi que ses informations:
+
+```shell
+[3XX](default_temp)
+fullname = New User
+username = newuser
+secret = password
+Callerid ="Commerciaux" <3XX>
+mailbox = 3XX
+context = commerciaux
+```
 
 ## Procédure en cas de départ d'un employé
 
-## Procédure en cas d'ajout d'une nouvelle page web
+En cas de départ d'un employé (commercial, comptable) il suffit de supprimer la partie correspondant à cette utilisateur dans le fichier [users.conf](https://github.com/noellekh/AdminII2022/blob/main/VoIP/conf/users.conf)
+
+
 
 # Toubleshooting
 
