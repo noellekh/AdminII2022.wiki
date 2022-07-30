@@ -97,6 +97,21 @@ C'est un logiciel libre qui offre les avantage de la téléphonie IP. Il possèd
 
 Le choix pour le service VoIP est **Asteriks** car c'est un logiciel assez complet et qui offre toutes les fonctionnalités nécessaires à l'entreprise; l'accessibilité depuis innternet, la communication entre les employé grace aux appels, la messagerie instantanée ou encore les vidéoconférences et la boite vocale. En effet  En plus d'être leader du marché, il est entièrement gratuit. Pour finir sa documentation nous fourni l'aide utile à surmonter sa complexité. 
 
+
+# Dialpan
+
+|Numéro SIP |Département |
+|-----------|------------|
+|100        |Direction   |
+|101        |Secrétariat |
+|200        |Comptabilité|
+|201        |Comptable 1 |
+|202        |Comptable 2 |
+|300        |Commerciaux |
+|401        |Atelier     |
+|402        |Hangar      |
+|500        |Voicemail   | 
+
 ## Elément de configuration
 
 - [ ] Installation d'Astériks
