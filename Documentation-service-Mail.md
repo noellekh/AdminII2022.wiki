@@ -68,7 +68,7 @@ Pour mettre à jour Dovecot il suffit de taper en ligne de commande dans le rép
 ```shell
 $ sudo apt-get install -y dovecot-core dovecot-imapd dovecot-mysql
 $ sudo apt-get install -y dovecot-sieve dovecot-managesieved
-``
+```
 
 ### Base de données
 
