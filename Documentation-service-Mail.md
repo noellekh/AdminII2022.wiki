@@ -5,32 +5,26 @@ Les fichiers de configuration du service Mail se trouve [ici](https://github.com
 Ils sont organisés de la manière suivante;
 
 * [Dockerfile] pour l'installation du système ainsi que Postfix et Dovecot
-* [docker-compose.yml] pour la lancement des logiciels 
-* le répertoire [postfix] contient les fichiers de configuration de Postfix:
-   - [main.cf] est le fichier qui contient les configurations de base de Postfix.
-   - [master.cf] est le fichier de configuration des processus 
-   - [mysql-virtual-mailbox-domains.cf] fichier de configuration de postfix pour MySQL contenant le nom de domaine
-   - [mysql-virtual-mailbox-maps.cf] fichier de configuration de postfix pour MySQL contenant une requête pour obtenir les adresses mail.
 
-* le répertoire [dovecot] qui contient les fichiers de configuration de Dovecot:
-   - [10-auth.conf] pour s'authentifier,
-   - [10-mail.conf] pour choisir les instructions de la boite mail,
-   - [10-ssl.conf] contient les paramètres SSL
-   - [10-master.conf] contient la configuration pour lier Postfix et Dovecot 
-   - [dovecot.conf] fichier de configuration de base
-   - [default.sieve] fichier pour trier les courriers en SPAM
-   - [dovecot-sql.conf.ext] permet d'accéder à la base de données et de tirer les informations. 
+* le répertoire [postfix](https://github.com/noellekh/AdminII2022/tree/main/MAIL/postfix) contient les fichiers de configuration de Postfix:
+   - [main.cf](https://github.com/noellekh/AdminII2022/blob/main/MAIL/postfix/main.cf) est le fichier qui contient les configurations de base de Postfix.
+   - [master.cf]https://github.com/noellekh/AdminII2022/blob/main/MAIL/postfix/master.cf) est le fichier de configuration des processus 
+   - [mysql-virtual-mailbox-domains.cf](https://github.com/noellekh/AdminII2022/blob/main/MAIL/postfix/mysql_virtual_domains_maps.cf) fichier de configuration de postfix pour MySQL contenant le nom de domaine
+   - [mysql-virtual-mailbox-maps.cf](https://github.com/noellekh/AdminII2022/blob/main/MAIL/postfix/mysql_virtual_mailbox_maps.cf) fichier de configuration de postfix pour MySQL contenant une requête pour obtenir les adresses mail.
+
+* le répertoire [dovecot](https://github.com/noellekh/AdminII2022/tree/main/MAIL/dovecot) qui contient les fichiers de configuration de Dovecot:
+   - [10-auth.conf](https://github.com/noellekh/AdminII2022/blob/main/MAIL/dovecot/10-auth.con) pour s'authentifier,
+   - [10-mail.conf](https://github.com/noellekh/AdminII2022/blob/main/MAIL/dovecot/10-mail.conf) pour choisir les instructions de la boite mail,
+   - [10-ssl.conf](https://github.com/noellekh/AdminII2022/blob/main/MAIL/dovecot/10-ssl.conf) contient les paramètres SSL
+   - [10-master.conf](https://github.com/noellekh/AdminII2022/blob/main/MAIL/dovecot/10-master.conf) contient la configuration pour lier Postfix et Dovecot 
+   - [dovecot.conf](https://github.com/noellekh/AdminII2022/blob/main/MAIL/dovecot/dovecot.conf) fichier de configuration de base
+   - [default.sieve](https://github.com/noellekh/AdminII2022/blob/main/MAIL/dovecot/default.conf) fichier pour trier les courriers en SPAM
+   - [dovecot-sql.conf.ext](https://github.com/noellekh/AdminII2022/blob/main/MAIL/dovecot/dovecot-sql.conf.ext) permet d'accéder à la base de données et de tirer les informations. 
 
 [source](https://wiki.dovecot.org/BasicConfiguration)
 
-
-## Dockerfile
-
-## docker-compose.yml
-
 ## main.cf
-
-C'est dans ce fichier qu'on va pouvoir configurer les éléments de base comme:
+>C'est dans ce fichier qu'on va pouvoir configurer les éléments de base comme:
 * le nom d'hôte `myhostname = mail.nozazkh.com`,  
 
 * les noms de domaine `mydomain = nozazkh.com`, 
