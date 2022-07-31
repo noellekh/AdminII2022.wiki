@@ -6,8 +6,23 @@ Ils sont organisés de la manière suivante;
 
 * [Dockerfile] pour l'installation du système ainsi que Postfix et Dovecot
 * [docker-compose.yml] pour la lancement des logiciels 
-* le dossier [postfix] contient les fichiers de configuration de Postfix:
+* le répertoire [postfix] contient les fichiers de configuration de Postfix:
    - [main.cf] est le fichier qui contient les configurations de base de Postfix.
+   - [master.cf] est le fichier de configuration des processus 
+   - [mysql-virtual-mailbox-domains.cf] fichier de configuration de postfix pour MySQL contenant le nom de domaine
+   - [mysql-virtual-mailbox-maps.cf] fichier de configuration de postfix pour MySQL contenant une requête pour obtenir les adresses mail.
+
+* le répertoire [dovecot] qui contient les fichiers de configuration de Dovecot:
+   - [10-auth.conf] pour s'authentifier,
+   - [10-mail.conf] pour choisir les instructions de la boite mail,
+   - [10-ssl.conf] contient les paramètres SSL
+   - [10-master.conf] contient la configuration pour lier Postfix et Dovecot 
+   - [dovecot.conf] fichier de configuration de base
+   - [default.sieve] fichier pour trier les courriers en SPAM
+   - [dovecot-sql.conf.ext] permet d'accéder à la base de données et de tirer les informations. 
+
+[source](https://wiki.dovecot.org/BasicConfiguration)
+
 
 ## Dockerfile
 
