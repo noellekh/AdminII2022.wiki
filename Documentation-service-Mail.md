@@ -8,7 +8,7 @@ Ils sont organisés de la manière suivante;
 
 * le répertoire [postfix](https://github.com/noellekh/AdminII2022/tree/main/MAIL/postfix) contient les fichiers de configuration de Postfix:
    - [main.cf](https://github.com/noellekh/AdminII2022/blob/main/MAIL/postfix/main.cf) est le fichier qui contient les configurations de base de Postfix.
-   - [master.cf]https://github.com/noellekh/AdminII2022/blob/main/MAIL/postfix/master.cf) est le fichier de configuration des processus 
+   - [master.cf](https://github.com/noellekh/AdminII2022/blob/main/MAIL/postfix/master.cf) est le fichier de configuration des processus 
    - [mysql-virtual-mailbox-domains.cf](https://github.com/noellekh/AdminII2022/blob/main/MAIL/postfix/mysql_virtual_domains_maps.cf) fichier de configuration de postfix pour MySQL contenant le nom de domaine
    - [mysql-virtual-mailbox-maps.cf](https://github.com/noellekh/AdminII2022/blob/main/MAIL/postfix/mysql_virtual_mailbox_maps.cf) fichier de configuration de postfix pour MySQL contenant une requête pour obtenir les adresses mail.
 
