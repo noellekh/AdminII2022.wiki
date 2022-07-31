@@ -139,15 +139,107 @@ ou pour supprimer
 DELETE FROM mailserver.virtual_domains where name ='example.com';
 ```
 
+
+[source](https://www.linode.com/docs/guides/email-with-postfix-dovecot-and-mysql/)
+
+
 # Toubleshooting
 
 ## Procédures et collecte d'information
 
-En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
+### Postfix
 
-* Logs : Fichiers /X/Y/logs.log
-* Procédure de test 1 : Taper la commande "...." pour tester la joignabilité du service. Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.
-* Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY. Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.
+* pour vérifier que les mails sont envoyés dans la file d'attente locale et distante
 
+```shell
+tail -f /var/log/maillog|grep postfix
+```
+
+* pour vérifier que la connection SMTP est sur le port 25
+
+```shell
+netstat -ant | grep 25
+```
+
+* pour vérifier la liste d'attente
+
+```shell
+mailq
+```
+
+* pour vérifier le statut de Postfix
+
+```shell
+systemctl status postfix
+```
+
+* vérifier que le domaine existe
+
+```shell
+dig imap.nozakh.com
+```
+
+* pour vérifier les logs
+
+```shell
+tail -f /var/log/maillog|grep postfix
+```
+
+[source](https://ashraflinux.wordpress.com/useful-postfix-commands-to-troubleshooting-postfix-issue/)
+
+### Dovecot
+
+* pour vérifier le statut de Dovecot
+
+```shell
+service dovecot status
+```
+
+* pour vérifier les logs
+
+```shell
+tail /var/log/upstart/dovecot.log
+```
+
+* vérifier que le domaine existe
+
+```shell
+dig imap.nozakh.com
+```
+
+[source](http://www.troubleshooters.com/emailtech/imap_troubleshooting.htm)
 ## Erreurs fréquentes
 
+Voici quelques erreurs fréquente pour le service mail:
+
+* Erreur d'envoie
+
+```shell
+SMTP error from remote mail server after RCPT TO:<user2@domain2.com>:
+host mx.server.com [xxx.xxx.xxx.xxx]: 550-Verification failed for <user1@domain1.com>
+550-No Such User Here : Sender verify failed
+```
+
+cette erreur est due à une mauvaise configuration des paramètres des emails ou bien que le compte n'existe pas ou encore un problème de permission.
+
+* Erreur de configuration
+
+```shell
+SMTP error from remote mail server after RCPT TO:<user@domain.com>:
+host domain.com [xx.xx.xx.xx]: 550-Please turn on SMTP Authentication in your mail client.
+550-(host.domain.com) [yy.yy.yy.yy]: __ is not permitted to relay through this server without authentication.
+```
+
+cette erreur est due à une mauvaise authentification ou une mauvaise configuration du domaine
+
+* Erreur de connection au serveur
+
+```shell
+Code 2: Error Connecting with Server. If you have a firewall enabled please make sure that port 25 is open. If you have an Anti-Virus program running please make sure that it is configured NOT to check OUT BOUND email.
+```
+
+cette erreur ce produit après l'envoie de plusieurs mails avec succès, ceci est du à une limitation du serveur SMTP (vitesse d'envoie, débit de mail envoyé par heure ou par jour)
+
+[source](https://bobcares.com/blog/smtp-error-from-remote-mail-server-after-rcpt-to/)
+
+[source](https://group-mail.com/email-error-codes/code-2-error-connecting-with-server-if-you-have-a-firewall-enabled/)
