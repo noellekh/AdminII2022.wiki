@@ -1,10 +1,33 @@
 # Organisation des configurations
 
-Les fichiers de configuration du service Mail se trouve ici.
+Les fichiers de configuration du service Mail se trouve [ici](https://github.com/noellekh/AdminII2022/tree/main/MAIL).
 
 Ils sont organisés de la manière suivante;
 
-* ...
+* [Dockerfile] pour l'installation du système ainsi que Postfix et Dovecot
+* [docker-compose.yml] pour la lancement des logiciels 
+* le dossier [postfix] contient les fichiers de configuration de Postfix:
+   - [main.cf] est le fichier qui contient les configurations de base de Postfix.
+
+## Dockerfile
+
+## docker-compose.yml
+
+## main.cf
+
+C'est dans ce fichier qu'on va pouvoir configurer les éléments de base comme:
+* le nom d'hôte `myhostname = mail.nozazkh.com`,  
+
+* les noms de domaine `mydomain = nozazkh.com`, 
+
+* l'envoie de message avec `myorigin = $mydomain` pour définir l'adresse d'émission des messages postés localement,
+
+* la réception de message avec `inet_interfaces = all` pour définir quel sont les adresse des machines qui peuvent recevoir du courrier et `mydestination = $myhostname, localhost.nozakh.com, localhost` pour définir une liste de domaine ou nom de machine qui seront la destination finale,
+
+* le protocole utilisé pour délivrer les messages `default_transport = smtp`.
+
+[source](https://mirabellug.org/docs/documentations/postfixfetchmail/x110.html)
+
 
 # Maintenance
 
