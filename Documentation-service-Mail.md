@@ -48,11 +48,96 @@ C'est dans ce fichier qu'on va pouvoir configurer les éléments de base comme:
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
+
+
 ## Procédure en cas d'ajout d'un nouvel utilisateur
 
-## Procédure en cas de départ d'un employé
+### Postfix
 
-## Procédure en cas d'ajout d'une nouvelle page web
+Pour mettre à jour Postfix il suffit de taper en ligne de commande dans le répertoire courant sur service mail;
+
+```shell
+$ sudo apt update
+$ sudo apt-get install -y postfix postfix-mysql
+```
+
+### Dovecot
+
+Pour mettre à jour Dovecot il suffit de taper en ligne de commande dans le répertoire courant sur service mail;
+
+```shell
+$ sudo apt-get install -y dovecot-core dovecot-imapd dovecot-mysql
+$ sudo apt-get install -y dovecot-sieve dovecot-managesieved
+``
+
+### Base de données
+
+Pour mettre à jour la base de données il suffit de taper en ligne de commande dans le répertoire courant sur service mail;
+
+```shell
+$ sudo apt update
+$ sudo apt-get install mariadb-server -y
+```
+
+## Procédure pour ajouter un utilisateur
+
+En ligne de commande du répertoire du service mail il suffit de taper;
+
+```shell
+ sudo doveadm pw -s SHA512-CRYPT -p "password" -r 5000
+
+```
+récupérer ensuite le mot de passe haché commençant par `$6`.
+
+Se connecter ensuite à la base de donnée:
+
+```shell
+ sudo mysql -u root -p
+
+```
+
+Une fois connecté taper:
+
+```shell
+ INSERT INTO mailserver.virtual_users (domain_id, password , email) VALUES ('1', 'hash', 'user@example.com');
+```
+
+où mailserver.virtual_users est la table contenant les utilisateurs, hash est le mot de passe haché récupéré précédemment et user@example.com le nouvel utilisateur avec le nom de domaine.
+
+## Procédure pour supprimer un. utilisateur
+
+Se connecter à la base de donnée:
+
+```shell
+ sudo mysql -u root -p
+```
+
+taper ensuite
+
+```shell
+DELETE FROM mail server.virtual_users where email = 'user@example.com';
+```
+
+
+## Procédure pour ajouter/supprimer un domaine
+
+Se connecter à la base de donnée;
+
+```shell
+ sudo mysql -u root -p
+```
+
+taper ensuite pour ajouter un domaine
+
+```shell
+INSERT INTO mailserver.virtual_domains (name) VALUES ('example.com');
+```
+
+ou pour supprimer
+
+```shell
+DELETE FROM mailserver.virtual_domains where name ='example.com';
+```
 
 # Toubleshooting
 
